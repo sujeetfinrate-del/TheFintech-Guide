@@ -1,0 +1,145 @@
+<p><!-- wp:paragraph --></p>
+<p>&nbsp;</p>
+<h2 dir="ltr">&nbsp;</h2>
+<h2 dir="ltr">What Are the Top 5 Crypto Payment Gateways?</h2>
+<p dir="ltr"><strong>Five strong options are NOWPayments, CoinGate, BitPay, Coinbase Business and BTCPay Server.</strong> Each fits a different business, so compare <a href="https://thefinrate.com/companies/crypto/crypto-payment-gateways/">crypto payment gateway providers</a> by where you operate, which coins customers use and how you want to receive money.</p>
+<p dir="ltr">This is an editorial shortlist rather than a single ranking. Fees reflect published information available in December 2026, so confirm them before you sign up.</p>
+<h3 dir="ltr">Which crypto payment gateway is best for your business?</h3>
+<p dir="ltr"><strong>NOWPayments suits businesses wanting many coins. CoinGate is a good fit for euro payouts, BitPay for bank settlement, Coinbase Business for eligible Coinbase users and BTCPay Server for self-custody.</strong></p>
+<div dir="ltr">
+<table>
+<thead>
+<tr>
+<th scope="col">Gateway</th>
+<th scope="col">Best for</th>
+<th scope="col">Published processing fee</th>
+<th scope="col">Who holds payments</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>NOWPayments</td>
+<td>Wide coin choice</td>
+<td>About 1%, varies with setup and conversion</td>
+<td>Your wallet or an optional hosted balance</td>
+</tr>
+<tr>
+<td>CoinGate</td>
+<td>EU merchants wanting euros</td>
+<td>1% on Standard</td>
+<td>CoinGate until payout</td>
+</tr>
+<tr>
+<td>BitPay</td>
+<td>Bank settlement</td>
+<td>1% to 2% plus 25&cent;, by volume</td>
+<td>BitPay until settlement</td>
+</tr>
+<tr>
+<td>Coinbase Business</td>
+<td>Eligible US and Singapore businesses</td>
+<td>1% for migrated Commerce merchants</td>
+<td>Coinbase</td>
+</tr>
+<tr>
+<td>BTCPay Server</td>
+<td>Bitcoin and control</td>
+<td>No processing fee</td>
+<td>Your wallet</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p dir="ltr">Processing fees are only part of the bill. Conversion, withdrawals, blockchain network charges and hosting can add to it.</p>
+<h3 dir="ltr">What is a crypto payment gateway?</h3>
+<p dir="ltr"><strong>A crypto payment gateway lets a business request and track cryptocurrency payments. It creates the payment details, watches the blockchain and tells your store when a payment arrives.</strong></p>
+<p dir="ltr">Some gateways hold funds and later send you crypto or conventional money. Others send payments directly to a wallet you control.</p>
+<p dir="ltr">That difference is called custody. A hosted provider can handle more of the work, while self-custody puts wallet security and backups on your desk.</p>
+<h3 dir="ltr">1. NOWPayments: best for a wide choice of coins</h3>
+<p dir="ltr"><strong>NOWPayments supports more than 350 currencies. It is worth considering if your customers hold a broad mix of assets.</strong></p>
+<p dir="ltr">It offers payments to your own wallet and an optional hosted balance. Published service pricing starts around 1% for payments without conversion, although rates vary by arrangement. Automatic conversion adds to the cost, and network fees are separate.</p>
+<p dir="ltr">A long coin list looks generous, but check the networks you actually need. The same stablecoin can run on several blockchains. A customer who sends it on the wrong one can create a slow and costly support case.</p>
+<h3 dir="ltr">2. CoinGate: best for EU merchants wanting euros</h3>
+<p dir="ltr"><strong>CoinGate charges 1% on its Standard plan and offers payouts in conventional money or crypto. SEPA withdrawals are free, subject to its payout terms.</strong></p>
+<p dir="ltr">It suits an online store that wants customers to pay in crypto while the business keeps its accounts in euros. The minimum withdrawal is &euro;50, and SWIFT transfers carry an extra charge.</p>
+<p dir="ltr">CoinGate holds funds until payout and requires business verification. Its coin selection is also narrower than the largest lists. That may matter less than it sounds if most customers pay with a few popular assets.</p>
+<h3 dir="ltr">3. BitPay: best for bank settlement</h3>
+<p dir="ltr"><strong>BitPay can send settlement to a bank, keep it in crypto or combine the two. It is a practical choice for companies that want a hosted service and limited price exposure.</strong></p>
+<p dir="ltr">Its published rate is 2% plus 25&cent; below $500,000 in monthly volume. It falls to 1.5% plus 25&cent; up to $999,999, then 1% plus 25&cent; from $1 million.</p>
+<p dir="ltr">The fixed charge matters on small orders. On a $5 payment, 2% plus 25&cent; comes to 35&cent;, or 7% of the sale.</p>
+<h3 dir="ltr">4. Coinbase Business: best for eligible Coinbase users</h3>
+<p dir="ltr"><strong>Coinbase Business suits US and Singapore companies that already manage money or crypto with Coinbase. It offers payment links and a place to manage the funds.</strong></p>
+<p dir="ltr">Coinbase Commerce merchants who moved over have a published 1% processing fee. Other users should check the fee shown for their account and payment links.</p>
+<p dir="ltr">Availability is the first thing to confirm. An older tutorial may still describe Coinbase Commerce, which no longer works the same way. Check your checkout integration before planning a launch around it.</p>
+<h3 dir="ltr">5. BTCPay Server: best for self-custody</h3>
+<p dir="ltr"><strong>BTCPay Server is free, open source software that sends payments to your own wallet. It charges no processing fee and works especially well for Bitcoin and Lightning payments.</strong></p>
+<p dir="ltr">You still pay hosting and network costs. Someone must update the server, protect backups and solve problems. Free software can feel less free at 2 a.m. when checkout stops working.</p>
+<p dir="ltr">It does not provide built in conversion to dollars or euros. You can arrange that separately if you need conventional money.</p>
+<h3 dir="ltr">How much do crypto payment gateways cost?</h3>
+<p dir="ltr"><strong>On $10,000 spread across 100 payments of $100, processing fees range from zero to $225 using the published rates below.</strong></p>
+<div dir="ltr">
+<table>
+<thead>
+<tr>
+<th scope="col">Gateway</th>
+<th scope="col">Example processing cost</th>
+<th scope="col">Costs not included</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>NOWPayments at 1%</td>
+<td>$100</td>
+<td>Network and conversion</td>
+</tr>
+<tr>
+<td>CoinGate at 1%</td>
+<td>$100</td>
+<td>Applicable payout and exchange charges</td>
+</tr>
+<tr>
+<td>BitPay at 2% plus 25&cent;</td>
+<td>$225</td>
+<td>Applicable network and banking costs</td>
+</tr>
+<tr>
+<td>Coinbase Business at 1%</td>
+<td>$100</td>
+<td>Applicable conversion and payout charges</td>
+</tr>
+<tr>
+<td>BTCPay Server</td>
+<td>$0</td>
+<td>Hosting, network and your time</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p dir="ltr">These figures do not show the final cost of each service. Request a quote based on your order size, coins and payout currency.</p>
+<h3 dir="ltr">How can you avoid price swings?</h3>
+<p dir="ltr"><strong>Use automatic conversion into conventional money or a suitable stablecoin, and check exactly when the gateway locks the rate.</strong></p>
+<p dir="ltr">A stablecoin aims to track another asset, often the US dollar. It can still lose that link and brings issuer and network risks.</p>
+<p dir="ltr">Also set rules for late and partial payments. A customer may send the wrong amount or pay after the quote expires. Your checkout and support team need to know what happens next.</p>
+<h3 dir="ltr">Are crypto payments safe for merchants?</h3>
+<p dir="ltr"><strong>Confirmed blockchain payments are generally irreversible, but merchants still face fraud, wallet theft, sanctions and customer disputes.</strong></p>
+<p dir="ltr">Use strong account security, restrict withdrawal access and test refunds before launch. A refund is a new payment, so verify the customer's wallet and network carefully.</p>
+<p dir="ltr">Check the gateway's legal company, permissions and service area. In the EU, look for the relevant authorisation under the Markets in Crypto-Assets rules. Your business may also have tax and record keeping duties.</p>
+<h3 dir="ltr">How should you choose among the five?</h3>
+<p dir="ltr"><strong>Start with availability, then payout currency, supported coins, fees and control of funds. Test your top two with a small payment.</strong></p>
+<p dir="ltr">Make a full test order, including a refund. Check whether the store updates correctly and whether your accountant can match the payment to the sale.</p>
+<p dir="ltr">If you're considering other ways to take digital assets, explore our <a href="https://thefinrate.com/crypto-payments/">cryptocurrency payment provider listings</a>. Use any listing as a lead, then complete your own checks.</p>
+<h3 dir="ltr">Frequently asked questions</h3>
+<h4 dir="ltr">Which crypto payment gateway has the lowest fees?</h4>
+<p dir="ltr">BTCPay Server has no processing fee, but you pay for hosting and maintenance. A hosted gateway may cost less overall if you lack technical staff.</p>
+<h4 dir="ltr">Can I accept crypto and receive dollars or euros?</h4>
+<p dir="ltr">Yes. Services such as BitPay and CoinGate offer conventional currency settlement in supported markets. Check eligibility and conversion costs.</p>
+<h4 dir="ltr">Do crypto payments have chargebacks?</h4>
+<p dir="ltr">Blockchain transfers do not have the usual card chargeback process. Customers can still dispute an order, and merchant refund duties can still apply.</p>
+<h4 dir="ltr">Which gateway is best for Shopify or WooCommerce?</h4>
+<p dir="ltr">Check the current official integration for your store and country. Test it before launch, especially if a guide refers to Coinbase Commerce.</p>
+<h4 dir="ltr">Should a business keep the crypto it receives?</h4>
+<p dir="ltr">That depends on its cash needs, risk tolerance and local rules. If you need to pay suppliers in conventional money, automatic conversion can reduce price risk.</p>
+<h3 dir="ltr">Choose the gateway that fits your payout</h3>
+<p dir="ltr">Write down your country, preferred payout currency, expected order size and top three coins. That short list will rule out some providers quickly. Then run a small live payment through the best match and confirm that the money arrives where you expect.</p>
+<!-- /wp:paragraph -->
+<p><!-- /wp:paragraph --></p>
